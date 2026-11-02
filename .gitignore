@@ -1,0 +1,17 @@
+# Java / IntelliJ / OS
+*.class
+*.log
+*.ctxt
+*.jar
+*.war
+*.ear
+*.iml
+out/
+build/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Built artifacts
+bin/
+classes/
